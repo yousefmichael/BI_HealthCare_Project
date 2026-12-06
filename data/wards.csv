@@ -1,0 +1,16 @@
+ward_id,ward_name,department,floor_number,bed_capacity
+W001,General Medicine,Medicine,1,27
+W002,Cardiology,Cardiology,2,34
+W003,Neurology,Neurology,3,41
+W004,Orthopedics,Surgery,4,48
+W005,Emergency,Emergency,5,24
+W006,ICU A,cardioLOGY ,1,31
+W007,ICU B,Critical Care,2,38
+W008,Pediatrics,Pediatrics,3,45
+W009,Maternity,Obstetrics,4,21
+W010,Oncology,,5,28
+W011,Pulmonology,Medicine,1,35
+W012,Nephrology,Medicine,2,42
+W013,Surgery A,Surgery,3,49
+W014,Surgery B,Surgery,4,25
+W015,Observation,Emergency,5,32
